@@ -1,0 +1,447 @@
+{
+  "packages": [
+    {
+      "type": "service",
+      "id": "amazon",
+      "manifestId": "amazon",
+      "name": "Amazon Games",
+      "version": "2.0.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Requires Amazon Games app; discovers and launches locally installed titles.",
+      "description": "Requires the Amazon Games app to be installed. Reads only its bounded local installation database, then returns URI launch descriptions for the core to execute. Owned-library sync is pending support for the client's DPAPI-protected entitlement cache.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "services/amazon"
+      },
+      "service": {
+        "recommendedForOnboarding": true,
+        "tags": [
+          "storefront",
+          "library",
+          "launch"
+        ],
+        "categories": [
+          "Library"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v2/services/amazon/amazon.unu",
+        "digest": "09363254420e2439d8b3b34bb07166ca696c4d9bf0c185bb78bc63218d8e1847"
+      }
+    },
+    {
+      "type": "service",
+      "id": "gog",
+      "manifestId": "gog",
+      "name": "GOG",
+      "version": "2.0.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Discover installed and owned games from GOG.",
+      "description": "Reads installed GOG games from the bounded Windows registry key and, after sign-in, overlays the owned library through GOG's APIs. Actions are descriptions executed by the core.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "services/gog"
+      },
+      "service": {
+        "recommendedForOnboarding": true,
+        "tags": [
+          "storefront",
+          "library",
+          "launch"
+        ],
+        "categories": [
+          "Library"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v2/services/gog/gog.unu",
+        "digest": "6b8ee6482d9d0ff2da1ee3bdc21f380a6189cc7c92525161d57d023d811f0a21"
+      }
+    },
+    {
+      "type": "service",
+      "id": "local-folder",
+      "manifestId": "local-folder",
+      "name": "Local Folder",
+      "version": "2.0.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Discover installed games from up to four folders you point at, no storefront required.",
+      "description": "Scans up to four user-approved folders (for example one per disk), one level deep, for installed Windows games: each subfolder is treated as a game and its most likely .exe is picked (with manual overrides available). No account, no network, no ownership claim beyond what is found on disk.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "services/local-folder"
+      },
+      "service": {
+        "recommendedForOnboarding": false,
+        "tags": [
+          "library",
+          "local",
+          "launch"
+        ],
+        "categories": [
+          "Library"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v2/services/local-folder/local-folder.unu",
+        "digest": "6812b626cd6c38eb90a2628e3a449769a666227a3bb486c194bfc37e2f2d4072"
+      }
+    },
+    {
+      "type": "service",
+      "id": "steam",
+      "manifestId": "steam",
+      "name": "Steam",
+      "version": "2.0.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Discover, authenticate, and launch games from a local Steam installation.",
+      "description": "Reads your local Steam installation and authenticated Steam library through unu's provider sandbox. Launch, install, and uninstall actions are still described by the provider and executed by the core. Achievements need only your Steam login; a Steam Web API key is an optional alternative.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "services/steam"
+      },
+      "service": {
+        "recommendedForOnboarding": true,
+        "tags": [
+          "storefront",
+          "library",
+          "launch"
+        ],
+        "categories": [
+          "Library"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v2/services/steam/steam.unu",
+        "digest": "dbde7627236893fb7f0e6c8c067614c3b27aedd1dd0f80251582d6a275df3f02"
+      }
+    },
+    {
+      "type": "service",
+      "id": "steamgriddb",
+      "manifestId": "steamgriddb",
+      "name": "SteamGridDB",
+      "version": "2.0.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Fetch richer cover, background, and logo art from SteamGridDB.",
+      "description": "Uses your SteamGridDB API key to enrich discovered games with cover, background, and logo art. The provider returns asset references; unu resolves and caches the images.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "services/steamgriddb"
+      },
+      "service": {
+        "recommendedForOnboarding": true,
+        "tags": [
+          "metadata",
+          "art",
+          "covers"
+        ],
+        "categories": [
+          "Metadata"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v2/services/steamgriddb/steamgriddb.unu",
+        "digest": "798960f9aa8f96eae14c458ff0126ed9ba985edb50da6e41125c783ffb42df23"
+      }
+    },
+    {
+      "type": "service",
+      "id": "igdb",
+      "manifestId": "igdb",
+      "name": "IGDB",
+      "version": "2.0.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Fetch descriptions, genres, release info, screenshots, and video trailers from IGDB.",
+      "description": "Uses a Twitch app-access token to enrich discovered games with descriptions, genres, developers, release years, ratings, cover/background art, screenshots, and video trailers for the game detail view. The provider returns asset references and video descriptors; unu resolves, caches, and serves the images.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "services/igdb"
+      },
+      "service": {
+        "recommendedForOnboarding": true,
+        "tags": [
+          "metadata",
+          "descriptions",
+          "screenshots",
+          "videos"
+        ],
+        "categories": [
+          "Metadata"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v2/services/igdb/igdb.unu",
+        "digest": "a1e13e5452eeafa757f732f20d17f9635df994899051039b318813af8358f73c"
+      }
+    },
+    {
+      "type": "service",
+      "id": "epic",
+      "manifestId": "epic",
+      "name": "Epic Games Store",
+      "version": "2.0.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Discover, authenticate, and launch games from Epic Games Store.",
+      "description": "Reads local Epic Games Launcher manifests for installed games and overlays the authenticated owned library through Epic services. Launch, install, and uninstall actions are descriptions returned to the core launch choke point.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "services/epic"
+      },
+      "service": {
+        "recommendedForOnboarding": true,
+        "tags": [
+          "storefront",
+          "library",
+          "launch"
+        ],
+        "categories": [
+          "Library"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v2/services/epic/epic.unu",
+        "digest": "6d7a435a8761786981f4d83bdb598f4f95063d2df0c6b0f2456aa0641a9343e3"
+      }
+    },
+    {
+      "type": "service",
+      "id": "microsoft-store",
+      "manifestId": "microsoft-store",
+      "name": "Microsoft Store",
+      "version": "2.0.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Discover locally installed Xbox and Microsoft Store games.",
+      "description": "Experimental local discovery from a user-configured Xbox app install root. Package identity, never folder or title similarity, is used for deduplication. Microsoft exposes no supported third-party ownership API, so this reports installed packages only.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "services/microsoft-store"
+      },
+      "service": {
+        "recommendedForOnboarding": false,
+        "tags": [
+          "storefront",
+          "library"
+        ],
+        "categories": [
+          "Library"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v2/services/microsoft-store/microsoft-store.unu",
+        "digest": "bc602aa75b8ca44ade03cc745996bcf0f1a8288db1ed94ece10bed11c486498c"
+      }
+    },
+    {
+      "type": "service",
+      "id": "xbox-game-pass",
+      "manifestId": "xbox-game-pass",
+      "name": "Xbox Game Pass",
+      "version": "2.0.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Show your Xbox Game Pass catalog and hand off install/launch to the Microsoft Store.",
+      "description": "Reads the public PC Game Pass catalog without signing in. PackageIdentityName provides a hard join to Microsoft Store installs when present; Win32 titles without it remain catalog-only. Install and Launch describe Microsoft Store product-page handoffs.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "services/xbox-game-pass"
+      },
+      "service": {
+        "recommendedForOnboarding": false,
+        "tags": [
+          "subscription",
+          "launch"
+        ],
+        "categories": [
+          "Subscriptions"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v2/services/xbox-game-pass/xbox-game-pass.unu",
+        "digest": "a70c9a4d8db10520c80438b648f5582df30260021fc6bb215e096e84fd41969a"
+      }
+    },
+    {
+      "type": "service",
+      "id": "ubisoft-plus",
+      "manifestId": "ubisoft-plus",
+      "name": "Ubisoft+",
+      "version": "2.0.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Show the live Ubisoft+ PC catalog and hand off install/launch to Ubisoft Connect.",
+      "description": "Shows the live Ubisoft+ PC catalog without asserting account ownership. Install, Launch, and Uninstall describe handoffs to Ubisoft Connect; local install detection belongs to the separate Ubisoft Connect provider.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "services/ubisoft-plus"
+      },
+      "service": {
+        "recommendedForOnboarding": false,
+        "tags": [
+          "subscription",
+          "launch"
+        ],
+        "categories": [
+          "Subscriptions"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v2/services/ubisoft-plus/ubisoft-plus.unu",
+        "digest": "6e7ad0e8b3ae6c9f61ca367162f6d688e914959e3a3f65573c469c195e7d05c6"
+      }
+    },
+    {
+      "type": "service",
+      "id": "ubisoft-connect",
+      "manifestId": "ubisoft-connect",
+      "name": "Ubisoft Connect",
+      "version": "2.0.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Discover configured Ubisoft Connect installs and launch them through Ubisoft Connect.",
+      "description": "Experimental local Ubisoft discovery. Because the current registry port cannot enumerate install subkeys, product ids must be configured explicitly; the provider then verifies each id against Ubisoft Connect's install registry and never guesses by title.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "services/ubisoft-connect"
+      },
+      "service": {
+        "recommendedForOnboarding": false,
+        "tags": [
+          "storefront",
+          "library",
+          "launch"
+        ],
+        "categories": [
+          "Library"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v2/services/ubisoft-connect/ubisoft-connect.unu",
+        "digest": "ce59890349ce62d850eecdd904ec03c217ea199740d17ca18dc57ee0cb3b31ca"
+      }
+    },
+    {
+      "type": "sound",
+      "id": "unu-soft",
+      "manifestId": "unu-soft",
+      "name": "Soft",
+      "version": "1.0.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Warm, restrained focus and activation sounds for couch navigation.",
+      "installSource": {
+        "path": "sounds/unu-soft"
+      },
+      "sound": {
+        "tags": [
+          "soft",
+          "minimal",
+          "couch"
+        ],
+        "categories": [
+          "Official"
+        ],
+        "icon": "presentation/icon.svg"
+      },
+      "description": "An original two-cue sound pack with short PCM WAV feedback for focus movement and activation.",
+      "license": "Bundled",
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v2/sounds/unu-soft/unu-soft.unu",
+        "digest": "8cd72b9c00a13d1c11c8badbeb9fa7ac036b1dad95ac2833de8add33ae1f59fc"
+      }
+    },
+    {
+      "type": "theme",
+      "id": "deck",
+      "manifestId": "deck",
+      "name": "Deck",
+      "version": "0.1.4",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "A dense couch dashboard with hero art, shelves, and gamepad-first controls.",
+      "installSource": {
+        "path": "themes/deck/dist"
+      },
+      "theme": {
+        "tags": [
+          "couch",
+          "hero",
+          "dark"
+        ],
+        "categories": [
+          "Official"
+        ],
+        "icon": "assets/presentation/icon.png",
+        "cover": "assets/presentation/cover.png",
+        "screenshots": [
+          "assets/presentation/screenshot-library.png",
+          "assets/presentation/screenshot-detail.png"
+        ]
+      },
+      "description": "Deck uses large media, compact metadata, and quick library filters for a console-style launcher surface.",
+      "license": "Bundled",
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v2/themes/deck/dist/deck.unu",
+        "digest": "37910f2798e7ed913817cb81e5e98fb911d1aa20a9c7ebd5b496fd3720ec03c2"
+      }
+    },
+    {
+      "type": "theme",
+      "id": "grey",
+      "manifestId": "grey",
+      "name": "Grey (reference)",
+      "version": "0.1.2",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "A quiet reference layout with compact cards and restrained contrast.",
+      "installSource": {
+        "path": "themes/grey"
+      },
+      "theme": {
+        "tags": [
+          "reference",
+          "compact",
+          "neutral"
+        ],
+        "categories": [
+          "Official",
+          "Reference"
+        ],
+        "icon": "assets/presentation/icon.png",
+        "cover": "assets/presentation/cover.png",
+        "screenshots": [
+          "assets/presentation/screenshot-library.png",
+          "assets/presentation/screenshot-detail.png"
+        ]
+      },
+      "description": "Grey is a minimal system-style theme for validating layout, focus, and settings surfaces without decorative treatment.",
+      "license": "Bundled",
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v2/themes/grey/grey.unu",
+        "digest": "7eafe804c16e160de152c1a4a5e270c0be3c6fc4adad3a1c9d8746e5d8366504"
+      }
+    }
+  ]
+}

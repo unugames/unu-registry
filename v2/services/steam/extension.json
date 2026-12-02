@@ -1,0 +1,80 @@
+{
+  "id": "steam",
+  "type": "service",
+  "version": "2.0.0",
+  "name": "Steam",
+  "permissions": {
+    "uriSchemes": [
+      "steam"
+    ],
+    "fs": {
+      "scopes": []
+    },
+    "registry": {
+      "keys": [
+        "HKCU\\Software\\Valve\\Steam"
+      ]
+    },
+    "knownPaths": {
+      "names": [
+        "home",
+        "appData"
+      ]
+    },
+    "http": {
+      "hosts": [
+        "api.steampowered.com"
+      ]
+    },
+    "webview": {
+      "urls": [
+        "store.steampowered.com"
+      ]
+    }
+  },
+  "settings": [
+    {
+      "key": "steamPath",
+      "label": "Steam install folder",
+      "type": "folder",
+      "required": false,
+      "secret": false
+    },
+    {
+      "key": "steamAccessToken",
+      "label": "Steam access token",
+      "type": "string",
+      "required": false,
+      "secret": true
+    },
+    {
+      "key": "steamWebApiKey",
+      "label": "Steam Web API key (optional)",
+      "labelKey": "core.settings.provider.steam.steamWebApiKey.label",
+      "help": "Optional alternative for loading your unlocked achievements. Leave blank to use your Steam sign-in.",
+      "helpKey": "core.settings.provider.steam.steamWebApiKey.help",
+      "type": "string",
+      "required": false,
+      "secret": true
+    },
+    {
+      "key": "steamId",
+      "label": "Steam ID",
+      "type": "string",
+      "required": false,
+      "secret": false
+    }
+  ],
+  "presentation": {
+    "icon": "assets/icon.png",
+    "cover": "assets/cover.jpg"
+  },
+  "capabilities": {
+    "library": "v1",
+    "launch": "v1",
+    "install": "v1",
+    "authenticate": "v1",
+    "achievements": "v1"
+  },
+  "entry": "index.js"
+}

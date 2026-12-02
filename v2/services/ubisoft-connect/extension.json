@@ -1,0 +1,40 @@
+{
+  "id": "ubisoft-connect",
+  "type": "service",
+  "version": "2.0.0",
+  "name": "Ubisoft Connect",
+  "permissions": {
+    "uriSchemes": [
+      "uplay"
+    ],
+    "http": {
+      "hosts": [
+        "xely3u4lod-dsn.algolia.net"
+      ]
+    },
+    "fs": {
+      "scopes": []
+    },
+    "knownPaths": {
+      "names": [
+        "home"
+      ]
+    },
+    "registry": {
+      "keys": [
+        "HKLM\\SOFTWARE\\WOW6432Node\\Ubisoft\\Launcher"
+      ]
+    }
+  },
+  "presentation": {
+    "icon": "assets/icon.png",
+    "cover": "assets/cover.png"
+  },
+  "settings": [],
+  "capabilities": {
+    "library": "v1",
+    "launch": "v1",
+    "install": "v1"
+  },
+  "entry": "index.js"
+}

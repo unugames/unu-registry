@@ -1,0 +1,46 @@
+{
+  "id": "gog",
+  "type": "service",
+  "version": "2.0.0",
+  "name": "GOG",
+  "permissions": {
+    "uriSchemes": [
+      "goggalaxy"
+    ],
+    "registry": {
+      "keys": [
+        "HKLM\\SOFTWARE\\WOW6432Node\\GOG.com\\Games"
+      ]
+    },
+    "http": {
+      "hosts": [
+        "embed.gog.com"
+      ]
+    },
+    "webview": {
+      "urls": [
+        "www.gog.com"
+      ]
+    }
+  },
+  "settings": [
+    {
+      "key": "gogCookies",
+      "label": "GOG session",
+      "type": "string",
+      "required": false,
+      "secret": true
+    }
+  ],
+  "presentation": {
+    "icon": "assets/icon.png",
+    "cover": "assets/cover.png"
+  },
+  "capabilities": {
+    "library": "v1",
+    "launch": "v1",
+    "install": "v1",
+    "authenticate": "v1"
+  },
+  "entry": "index.js"
+}

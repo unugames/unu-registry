@@ -1,0 +1,54 @@
+{
+  "id": "igdb",
+  "type": "service",
+  "version": "2.0.0",
+  "name": "IGDB",
+  "permissions": {
+    "http": {
+      "hosts": [
+        "api.igdb.com",
+        "id.twitch.tv"
+      ]
+    }
+  },
+  "settings": [
+    {
+      "key": "clientId",
+      "label": "Twitch Client ID",
+      "type": "string",
+      "required": true,
+      "secret": false,
+      "help": "Create an app at dev.twitch.tv/console/apps. IGDB authenticates through Twitch."
+    },
+    {
+      "key": "clientSecret",
+      "label": "Twitch Client Secret",
+      "type": "secret",
+      "required": true,
+      "secret": true,
+      "help": "The client secret from your Twitch developer app."
+    }
+  ],
+  "presentation": {
+    "icon": "assets/icon.png",
+    "cover": "assets/cover.png"
+  },
+  "capabilities": {
+    "metadata": "v1",
+    "artwork": "v1"
+  },
+  "supplies": [
+    "description",
+    "genre",
+    "developer",
+    "releaseYear",
+    "releaseDate",
+    "rating",
+    "media"
+  ],
+  "slots": [
+    "cover",
+    "background"
+  ],
+  "entry": "index.js"
+}

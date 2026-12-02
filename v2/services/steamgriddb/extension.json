@@ -1,0 +1,37 @@
+{
+  "id": "steamgriddb",
+  "type": "service",
+  "version": "2.0.0",
+  "name": "SteamGridDB",
+  "permissions": {
+    "http": {
+      "hosts": [
+        "www.steamgriddb.com"
+      ]
+    }
+  },
+  "settings": [
+    {
+      "key": "apiKey",
+      "label": "SteamGridDB API key",
+      "type": "secret",
+      "required": true,
+      "secret": true,
+      "help": "Generate a key at https://www.steamgriddb.com/profile/preferences/api"
+    }
+  ],
+  "presentation": {
+    "icon": "assets/icon.png",
+    "cover": "assets/cover.png"
+  },
+  "capabilities": {
+    "metadata": "v1",
+    "artwork": "v1"
+  },
+  "slots": [
+    "cover",
+    "background",
+    "logo"
+  ],
+  "entry": "index.js"
+}
