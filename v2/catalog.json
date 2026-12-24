@@ -98,7 +98,7 @@
       "id": "steam",
       "manifestId": "steam",
       "name": "Steam",
-      "version": "2.0.0",
+      "version": "2.2.0",
       "apiVersion": "v1",
       "trust": "official",
       "maintainer": "unu",
@@ -121,7 +121,7 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v2/services/steam/steam.unu",
-        "digest": "dbde7627236893fb7f0e6c8c067614c3b27aedd1dd0f80251582d6a275df3f02"
+        "digest": "82821206841d1b4384bfd93b8207a4f27eaf46a39c733a8dd3f7b491ec2425f5"
       }
     },
     {
@@ -129,7 +129,7 @@
       "id": "steamgriddb",
       "manifestId": "steamgriddb",
       "name": "SteamGridDB",
-      "version": "2.0.0",
+      "version": "2.0.2",
       "apiVersion": "v1",
       "trust": "official",
       "maintainer": "unu",
@@ -152,7 +152,7 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v2/services/steamgriddb/steamgriddb.unu",
-        "digest": "798960f9aa8f96eae14c458ff0126ed9ba985edb50da6e41125c783ffb42df23"
+        "digest": "3fc3c8a6430b5c081dd75bbebe9751a77d3525ba8ce342926d242731ccfa70ed"
       }
     },
     {
@@ -160,7 +160,7 @@
       "id": "igdb",
       "manifestId": "igdb",
       "name": "IGDB",
-      "version": "2.0.0",
+      "version": "2.2.1",
       "apiVersion": "v1",
       "trust": "official",
       "maintainer": "unu",
@@ -184,7 +184,7 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v2/services/igdb/igdb.unu",
-        "digest": "a1e13e5452eeafa757f732f20d17f9635df994899051039b318813af8358f73c"
+        "digest": "c5c881c6ce7047b3e91ebbb99ea1e380f9babd8f5330ad5a025162038aeec1a8"
       }
     },
     {
