@@ -370,5 +370,9 @@
         "digest": "8cd72b9c00a13d1c11c8badbeb9fa7ac036b1dad95ac2833de8add33ae1f59fc"
       }
     }
+  ],
+  "latestUnu": "0.8.0",
+  "unuReleases": [
+    "0.8.0"
   ]
 }
