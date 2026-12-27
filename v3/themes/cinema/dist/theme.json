@@ -1,0 +1,57 @@
+{
+  "id": "cinema",
+  "name": "Cinema",
+  "version": "1.0.0",
+  "needsUnu": "0.10",
+  "apiVersion": "v1",
+  "entry": "index.html",
+  "locales": [
+    "en",
+    "pt-BR",
+    "de",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "presentation": {
+    "summary": "Your games, on the big screen.",
+    "description": "Cinema puts your library in the spotlight, with large artwork and a row of covers.",
+    "author": "unu",
+    "tags": [
+      "couch",
+      "hero",
+      "dark"
+    ],
+    "categories": [
+      "Official"
+    ],
+    "license": "Bundled",
+    "icon": "assets/presentation/icon.png",
+    "cover": "assets/presentation/screenshot-installed.jpg",
+    "screenshots": [
+      "assets/presentation/screenshot-installed.jpg",
+      "assets/presentation/screenshot-library.jpg"
+    ]
+  },
+  "backgroundColor": "#050505",
+  "systemStyle": {
+    "surface": "#050505",
+    "panel": "#0b0b0b",
+    "text": "#F4F1EA",
+    "muted": "rgba(244,241,234,0.6)",
+    "accent": "#F4F1EA"
+  },
+  "settings": [
+    {
+      "key": "focusRing",
+      "label": "Focus color",
+      "type": "color",
+      "default": "#F4F1EA",
+      "token": "accent",
+      "required": false,
+      "secret": false,
+      "help": "The color of whatever is selected, everywhere in Cinema."
+    }
+  ]
+}
