@@ -28,7 +28,7 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/amazon/amazon.unu",
-        "digest": "80c7cee8cca2d07696837df01ab7bca0eab25d1a2309d16d7f3fbf418a7277be"
+        "digest": "b2868e737876e93a38b3821d4f7b076848241d23255f4238c953b6160de2b910"
       }
     },
     {
@@ -90,7 +90,7 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/gog/gog.unu",
-        "digest": "939d4802516825a2c16f868fc79d8a482cc011811639abaaf11aae9557e3df81"
+        "digest": "f89d679eca3fa8bf7fcd529163111824179ea725ad955cc03f8ff5525d55561c"
       }
     },
     {
@@ -152,7 +152,7 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/local-folder/local-folder.unu",
-        "digest": "b59395f4e45ffd740161d083928eefdf6e24942a6c8b32e19c9ac32598241d29"
+        "digest": "8ea1cb86849504c742725012e0c7338430b9ad79354f041f3ef81ba42ad3d40f"
       }
     },
     {
@@ -214,7 +214,7 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/steam/steam.unu",
-        "digest": "54de8a682d5505b86806e21f405a192c9112da296397feefcb1addd1becf6b95"
+        "digest": "d108a25128cf6737dfe4c6b4dbe70a854ca58d437df46446d32d50433b72ea70"
       }
     },
     {
@@ -276,7 +276,7 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/steamgriddb/steamgriddb.unu",
-        "digest": "4ba50c4c38231391f5d326b5ac6c237e85175a5f53450dddb0ffe4b6c78d310f"
+        "digest": "c42052f15adf6ced9bde248e6b86be0c8e37ce072f4901415cd784bf585ce390"
       }
     },
     {
@@ -308,7 +308,7 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/igdb/igdb.unu",
-        "digest": "f9909ec7ef2ba686ed943bc7d195cd1bf83f6c3c0938e61db975a0fd32abe749"
+        "digest": "cfd63ad531fa79b6c9bb51312aa5520746517fd8ceba510fb4b2c0b49f1a4c54"
       }
     },
     {
@@ -339,7 +339,7 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/epic/epic.unu",
-        "digest": "11edd42ab4f5f014d3888405a9e4f5476816f56664cc525e2e6678bc920efe13"
+        "digest": "bc262f4d90d9cc6c4d6133fc15817f5668fd5be20ebaeec1d93bb816f621edd9"
       }
     },
     {
@@ -400,7 +400,7 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/microsoft-store/microsoft-store.unu",
-        "digest": "83903d1c8fce572e7fac23acddd78d5ea28e7bf7a2400bac61ead48fbe21116b"
+        "digest": "47043d91f9a907dd7b13b3a530a13325c38efa41a28f0dd630b5867d84e1c789"
       }
     },
     {
@@ -460,7 +460,7 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/xbox-game-pass/xbox-game-pass.unu",
-        "digest": "9cd5fcffb6d3265a93386eadde25c45433a06c38439ea488f058d25438b922a4"
+        "digest": "f42b227caa5eeb3270b55c6b8e98e6e6eb9bfeda5b646d17df57579fbf675ba8"
       }
     },
     {
@@ -520,7 +520,7 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/ubisoft-plus/ubisoft-plus.unu",
-        "digest": "243bd8562ebc07d9c19a202e5657d531218afe5ec64ff19e6c023775d80c2ac8"
+        "digest": "08fec8761d6c59a4754c07ba64277a4d9c986802a7c6bbc1f3ef5c4d27ccfac9"
       }
     },
     {
@@ -581,7 +581,7 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/ubisoft-connect/ubisoft-connect.unu",
-        "digest": "c9fc4d794ab8e0d4c7176faf0bf309300c65a1529e27836cf916cc5aede0dd65"
+        "digest": "978cda2a4155075a1eb0113fb520e605ea3c24072c58d8203c8b34f04a4924d3"
       }
     },
     {
