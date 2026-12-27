@@ -1,7 +1,7 @@
 {
   "id": "cinema",
   "name": "Cinema",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "needsUnu": "0.10",
   "apiVersion": "v1",
   "entry": "index.html",

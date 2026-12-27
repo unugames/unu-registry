@@ -651,7 +651,7 @@
       "id": "cinema",
       "manifestId": "cinema",
       "name": "Cinema",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "apiVersion": "v1",
       "trust": "official",
       "maintainer": "unu",
@@ -679,7 +679,7 @@
       "license": "Bundled",
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/themes/cinema/dist/cinema.unu",
-        "digest": "831397c18a05730aa10e6af7284e1e444e52ea70bcaf03f4d4728c93cfd2ef4b"
+        "digest": "d681b753fc8e3019644cb090ce4db06ff80fabfb4c255723abea5dc81b1fb255"
       }
     }
   ],
