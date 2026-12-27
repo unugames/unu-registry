@@ -1,7 +1,8 @@
 {
   "id": "ubisoft-connect",
   "type": "service",
-  "version": "2.0.0",
+  "version": "3.0.0",
+  "needsUnu": "0.10",
   "name": "Ubisoft Connect",
   "permissions": {
     "uriSchemes": [
@@ -33,7 +34,7 @@
   "settings": [],
   "capabilities": {
     "library": "v1",
-    "launch": "v1",
+    "launch": "v2",
     "install": "v1"
   },
   "entry": "index.js"

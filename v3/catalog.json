@@ -5,7 +5,7 @@
       "id": "amazon",
       "manifestId": "amazon",
       "name": "Amazon Games",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "apiVersion": "v1",
       "trust": "official",
       "maintainer": "unu",
@@ -28,6 +28,37 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/amazon/amazon.unu",
+        "digest": "80c7cee8cca2d07696837df01ab7bca0eab25d1a2309d16d7f3fbf418a7277be"
+      }
+    },
+    {
+      "type": "service",
+      "id": "amazon",
+      "manifestId": "amazon",
+      "name": "Amazon Games",
+      "version": "2.0.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Requires Amazon Games app; discovers and launches locally installed titles.",
+      "description": "Requires the Amazon Games app to be installed. Reads only its bounded local installation database, then returns URI launch descriptions for the core to execute. Owned-library sync is pending support for the client's DPAPI-protected entitlement cache.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "older/service/amazon/2.0.0"
+      },
+      "service": {
+        "recommendedForOnboarding": true,
+        "tags": [
+          "storefront",
+          "library",
+          "launch"
+        ],
+        "categories": [
+          "Library"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v3/older/service/amazon/2.0.0/amazon.unu",
         "digest": "09363254420e2439d8b3b34bb07166ca696c4d9bf0c185bb78bc63218d8e1847"
       }
     },
@@ -36,7 +67,7 @@
       "id": "gog",
       "manifestId": "gog",
       "name": "GOG",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "apiVersion": "v1",
       "trust": "official",
       "maintainer": "unu",
@@ -59,6 +90,37 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/gog/gog.unu",
+        "digest": "939d4802516825a2c16f868fc79d8a482cc011811639abaaf11aae9557e3df81"
+      }
+    },
+    {
+      "type": "service",
+      "id": "gog",
+      "manifestId": "gog",
+      "name": "GOG",
+      "version": "2.0.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Discover installed and owned games from GOG.",
+      "description": "Reads installed GOG games from the bounded Windows registry key and, after sign-in, overlays the owned library through GOG's APIs. Actions are descriptions executed by the core.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "older/service/gog/2.0.0"
+      },
+      "service": {
+        "recommendedForOnboarding": true,
+        "tags": [
+          "storefront",
+          "library",
+          "launch"
+        ],
+        "categories": [
+          "Library"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v3/older/service/gog/2.0.0/gog.unu",
         "digest": "6b8ee6482d9d0ff2da1ee3bdc21f380a6189cc7c92525161d57d023d811f0a21"
       }
     },
@@ -67,7 +129,7 @@
       "id": "local-folder",
       "manifestId": "local-folder",
       "name": "Local Folder",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "apiVersion": "v1",
       "trust": "official",
       "maintainer": "unu",
@@ -90,6 +152,37 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/local-folder/local-folder.unu",
+        "digest": "b59395f4e45ffd740161d083928eefdf6e24942a6c8b32e19c9ac32598241d29"
+      }
+    },
+    {
+      "type": "service",
+      "id": "local-folder",
+      "manifestId": "local-folder",
+      "name": "Local Folder",
+      "version": "2.0.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Discover installed games from up to four folders you point at, no storefront required.",
+      "description": "Scans up to four user-approved folders (for example one per disk), one level deep, for installed Windows games: each subfolder is treated as a game and its most likely .exe is picked (with manual overrides available). No account, no network, no ownership claim beyond what is found on disk.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "older/service/local-folder/2.0.0"
+      },
+      "service": {
+        "recommendedForOnboarding": false,
+        "tags": [
+          "library",
+          "local",
+          "launch"
+        ],
+        "categories": [
+          "Library"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v3/older/service/local-folder/2.0.0/local-folder.unu",
         "digest": "6812b626cd6c38eb90a2628e3a449769a666227a3bb486c194bfc37e2f2d4072"
       }
     },
@@ -98,7 +191,7 @@
       "id": "steam",
       "manifestId": "steam",
       "name": "Steam",
-      "version": "2.2.0",
+      "version": "3.0.0",
       "apiVersion": "v1",
       "trust": "official",
       "maintainer": "unu",
@@ -121,6 +214,37 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/steam/steam.unu",
+        "digest": "54de8a682d5505b86806e21f405a192c9112da296397feefcb1addd1becf6b95"
+      }
+    },
+    {
+      "type": "service",
+      "id": "steam",
+      "manifestId": "steam",
+      "name": "Steam",
+      "version": "2.2.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Discover, authenticate, and launch games from a local Steam installation.",
+      "description": "Reads your local Steam installation and authenticated Steam library through unu's provider sandbox. Launch, install, and uninstall actions are still described by the provider and executed by the core. Achievements need only your Steam login; a Steam Web API key is an optional alternative.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "older/service/steam/2.2.0"
+      },
+      "service": {
+        "recommendedForOnboarding": true,
+        "tags": [
+          "storefront",
+          "library",
+          "launch"
+        ],
+        "categories": [
+          "Library"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v3/older/service/steam/2.2.0/steam.unu",
         "digest": "82821206841d1b4384bfd93b8207a4f27eaf46a39c733a8dd3f7b491ec2425f5"
       }
     },
@@ -152,7 +276,7 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/steamgriddb/steamgriddb.unu",
-        "digest": "3fc3c8a6430b5c081dd75bbebe9751a77d3525ba8ce342926d242731ccfa70ed"
+        "digest": "4ba50c4c38231391f5d326b5ac6c237e85175a5f53450dddb0ffe4b6c78d310f"
       }
     },
     {
@@ -184,7 +308,7 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/igdb/igdb.unu",
-        "digest": "c5c881c6ce7047b3e91ebbb99ea1e380f9babd8f5330ad5a025162038aeec1a8"
+        "digest": "f9909ec7ef2ba686ed943bc7d195cd1bf83f6c3c0938e61db975a0fd32abe749"
       }
     },
     {
@@ -192,7 +316,7 @@
       "id": "epic",
       "manifestId": "epic",
       "name": "Epic Games Store",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "apiVersion": "v1",
       "trust": "official",
       "maintainer": "unu",
@@ -215,6 +339,37 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/epic/epic.unu",
+        "digest": "11edd42ab4f5f014d3888405a9e4f5476816f56664cc525e2e6678bc920efe13"
+      }
+    },
+    {
+      "type": "service",
+      "id": "epic",
+      "manifestId": "epic",
+      "name": "Epic Games Store",
+      "version": "2.0.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Discover, authenticate, and launch games from Epic Games Store.",
+      "description": "Reads local Epic Games Launcher manifests for installed games and overlays the authenticated owned library through Epic services. Launch, install, and uninstall actions are descriptions returned to the core launch choke point.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "older/service/epic/2.0.0"
+      },
+      "service": {
+        "recommendedForOnboarding": true,
+        "tags": [
+          "storefront",
+          "library",
+          "launch"
+        ],
+        "categories": [
+          "Library"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v3/older/service/epic/2.0.0/epic.unu",
         "digest": "6d7a435a8761786981f4d83bdb598f4f95063d2df0c6b0f2456aa0641a9343e3"
       }
     },
@@ -223,7 +378,7 @@
       "id": "microsoft-store",
       "manifestId": "microsoft-store",
       "name": "Microsoft Store",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "apiVersion": "v1",
       "trust": "official",
       "maintainer": "unu",
@@ -245,6 +400,36 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/microsoft-store/microsoft-store.unu",
+        "digest": "83903d1c8fce572e7fac23acddd78d5ea28e7bf7a2400bac61ead48fbe21116b"
+      }
+    },
+    {
+      "type": "service",
+      "id": "microsoft-store",
+      "manifestId": "microsoft-store",
+      "name": "Microsoft Store",
+      "version": "2.0.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Discover locally installed Xbox and Microsoft Store games.",
+      "description": "Experimental local discovery from a user-configured Xbox app install root. Package identity, never folder or title similarity, is used for deduplication. Microsoft exposes no supported third-party ownership API, so this reports installed packages only.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "older/service/microsoft-store/2.0.0"
+      },
+      "service": {
+        "recommendedForOnboarding": false,
+        "tags": [
+          "storefront",
+          "library"
+        ],
+        "categories": [
+          "Library"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v3/older/service/microsoft-store/2.0.0/microsoft-store.unu",
         "digest": "bc602aa75b8ca44ade03cc745996bcf0f1a8288db1ed94ece10bed11c486498c"
       }
     },
@@ -253,7 +438,7 @@
       "id": "xbox-game-pass",
       "manifestId": "xbox-game-pass",
       "name": "Xbox Game Pass",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "apiVersion": "v1",
       "trust": "official",
       "maintainer": "unu",
@@ -275,6 +460,36 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/xbox-game-pass/xbox-game-pass.unu",
+        "digest": "9cd5fcffb6d3265a93386eadde25c45433a06c38439ea488f058d25438b922a4"
+      }
+    },
+    {
+      "type": "service",
+      "id": "xbox-game-pass",
+      "manifestId": "xbox-game-pass",
+      "name": "Xbox Game Pass",
+      "version": "2.0.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Show your Xbox Game Pass catalog and hand off install/launch to the Microsoft Store.",
+      "description": "Reads the public PC Game Pass catalog without signing in. PackageIdentityName provides a hard join to Microsoft Store installs when present; Win32 titles without it remain catalog-only. Install and Launch describe Microsoft Store product-page handoffs.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "older/service/xbox-game-pass/2.0.0"
+      },
+      "service": {
+        "recommendedForOnboarding": false,
+        "tags": [
+          "subscription",
+          "launch"
+        ],
+        "categories": [
+          "Subscriptions"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v3/older/service/xbox-game-pass/2.0.0/xbox-game-pass.unu",
         "digest": "a70c9a4d8db10520c80438b648f5582df30260021fc6bb215e096e84fd41969a"
       }
     },
@@ -283,7 +498,7 @@
       "id": "ubisoft-plus",
       "manifestId": "ubisoft-plus",
       "name": "Ubisoft+",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "apiVersion": "v1",
       "trust": "official",
       "maintainer": "unu",
@@ -305,6 +520,36 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/ubisoft-plus/ubisoft-plus.unu",
+        "digest": "243bd8562ebc07d9c19a202e5657d531218afe5ec64ff19e6c023775d80c2ac8"
+      }
+    },
+    {
+      "type": "service",
+      "id": "ubisoft-plus",
+      "manifestId": "ubisoft-plus",
+      "name": "Ubisoft+",
+      "version": "2.0.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Show the live Ubisoft+ PC catalog and hand off install/launch to Ubisoft Connect.",
+      "description": "Shows the live Ubisoft+ PC catalog without asserting account ownership. Install, Launch, and Uninstall describe handoffs to Ubisoft Connect; local install detection belongs to the separate Ubisoft Connect provider.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "older/service/ubisoft-plus/2.0.0"
+      },
+      "service": {
+        "recommendedForOnboarding": false,
+        "tags": [
+          "subscription",
+          "launch"
+        ],
+        "categories": [
+          "Subscriptions"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v3/older/service/ubisoft-plus/2.0.0/ubisoft-plus.unu",
         "digest": "6e7ad0e8b3ae6c9f61ca367162f6d688e914959e3a3f65573c469c195e7d05c6"
       }
     },
@@ -313,7 +558,7 @@
       "id": "ubisoft-connect",
       "manifestId": "ubisoft-connect",
       "name": "Ubisoft Connect",
-      "version": "2.0.0",
+      "version": "3.0.0",
       "apiVersion": "v1",
       "trust": "official",
       "maintainer": "unu",
@@ -336,6 +581,37 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/ubisoft-connect/ubisoft-connect.unu",
+        "digest": "c9fc4d794ab8e0d4c7176faf0bf309300c65a1529e27836cf916cc5aede0dd65"
+      }
+    },
+    {
+      "type": "service",
+      "id": "ubisoft-connect",
+      "manifestId": "ubisoft-connect",
+      "name": "Ubisoft Connect",
+      "version": "2.0.0",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Discover configured Ubisoft Connect installs and launch them through Ubisoft Connect.",
+      "description": "Experimental local Ubisoft discovery. Because the current registry port cannot enumerate install subkeys, product ids must be configured explicitly; the provider then verifies each id against Ubisoft Connect's install registry and never guesses by title.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "older/service/ubisoft-connect/2.0.0"
+      },
+      "service": {
+        "recommendedForOnboarding": false,
+        "tags": [
+          "storefront",
+          "library",
+          "launch"
+        ],
+        "categories": [
+          "Library"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v3/older/service/ubisoft-connect/2.0.0/ubisoft-connect.unu",
         "digest": "ce59890349ce62d850eecdd904ec03c217ea199740d17ca18dc57ee0cb3b31ca"
       }
     },
