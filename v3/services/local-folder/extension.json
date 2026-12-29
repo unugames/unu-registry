@@ -1,9 +1,9 @@
 {
   "id": "local-folder",
   "type": "service",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "needsUnu": "0.10",
-  "name": "Local Folder",
+  "name": "Local Games",
   "permissions": {
     "fs": {
       "scopes": []
@@ -16,7 +16,14 @@
       "type": "folder",
       "required": true,
       "secret": false,
-      "help": "Scanned one level deep: each subfolder here is treated as one game, and its most likely .exe is launched."
+      "help": "Scanned one level deep: each subfolder here is treated as one game, and its most likely .exe is launched.",
+      "group": {
+        "id": "games",
+        "kind": "folders",
+        "label": "Installed games",
+        "help": "Folders with games that are ready to play. Each folder inside is one game.",
+        "addLabel": "Add another folder"
+      }
     },
     {
       "key": "gameFolder2",
@@ -24,7 +31,14 @@
       "type": "folder",
       "required": false,
       "secret": false,
-      "help": "A second games folder -- for example on another disk. Scanned the same way as the first."
+      "help": "A second games folder -- for example on another disk. Scanned the same way as the first.",
+      "group": {
+        "id": "games",
+        "kind": "folders",
+        "label": "Installed games",
+        "help": "Folders with games that are ready to play. Each folder inside is one game.",
+        "addLabel": "Add another folder"
+      }
     },
     {
       "key": "gameFolder3",
@@ -32,7 +46,14 @@
       "type": "folder",
       "required": false,
       "secret": false,
-      "help": "A third games folder, scanned the same way as the first."
+      "help": "A third games folder, scanned the same way as the first.",
+      "group": {
+        "id": "games",
+        "kind": "folders",
+        "label": "Installed games",
+        "help": "Folders with games that are ready to play. Each folder inside is one game.",
+        "addLabel": "Add another folder"
+      }
     },
     {
       "key": "gameFolder4",
@@ -40,7 +61,92 @@
       "type": "folder",
       "required": false,
       "secret": false,
-      "help": "A fourth games folder, scanned the same way as the first."
+      "help": "A fourth games folder, scanned the same way as the first.",
+      "group": {
+        "id": "games",
+        "kind": "folders",
+        "label": "Installed games",
+        "help": "Folders with games that are ready to play. Each folder inside is one game.",
+        "addLabel": "Add another folder"
+      }
+    },
+    {
+      "key": "nasFolder",
+      "label": "Games to install (optional)",
+      "type": "folder",
+      "required": false,
+      "secret": false,
+      "help": "Each subfolder is one game (an ISO, a setup .exe, anything). Install opens that folder so you can run setup.",
+      "group": {
+        "id": "nas",
+        "kind": "folders",
+        "label": "Games to install",
+        "help": "Optional. Folders with games you keep and install when you want to play: on this PC, a USB drive or your network.",
+        "addLabel": "Add another folder",
+        "addFirstLabel": "Add a folder"
+      }
+    },
+    {
+      "key": "nasFolder2",
+      "label": "Games to install 2 (optional)",
+      "type": "folder",
+      "required": false,
+      "secret": false,
+      "help": "Another folder of game subfolders, read the same way.",
+      "group": {
+        "id": "nas",
+        "kind": "folders",
+        "label": "Games to install",
+        "help": "Optional. Folders with games you keep and install when you want to play: on this PC, a USB drive or your network.",
+        "addLabel": "Add another folder",
+        "addFirstLabel": "Add a folder"
+      }
+    },
+    {
+      "key": "nasFolder3",
+      "label": "Games to install 3 (optional)",
+      "type": "folder",
+      "required": false,
+      "secret": false,
+      "help": "Another folder of game subfolders, read the same way.",
+      "group": {
+        "id": "nas",
+        "kind": "folders",
+        "label": "Games to install",
+        "help": "Optional. Folders with games you keep and install when you want to play: on this PC, a USB drive or your network.",
+        "addLabel": "Add another folder",
+        "addFirstLabel": "Add a folder"
+      }
+    },
+    {
+      "key": "nasFolder4",
+      "label": "Games to install 4 (optional)",
+      "type": "folder",
+      "required": false,
+      "secret": false,
+      "help": "Another folder of game subfolders, read the same way.",
+      "group": {
+        "id": "nas",
+        "kind": "folders",
+        "label": "Games to install",
+        "help": "Optional. Folders with games you keep and install when you want to play: on this PC, a USB drive or your network.",
+        "addLabel": "Add another folder",
+        "addFirstLabel": "Add a folder"
+      }
+    },
+    {
+      "key": "pairings",
+      "label": "Games installed under another name",
+      "type": "string",
+      "required": false,
+      "secret": false,
+      "help": "Semicolon-separated Install folder=Installed folder pairs, for games whose installed folder has a different name.",
+      "group": {
+        "id": "advanced",
+        "kind": "advanced",
+        "label": "Advanced",
+        "help": "For folders with a different name, title or program."
+      }
     },
     {
       "key": "ignore",
@@ -48,7 +154,13 @@
       "type": "string",
       "required": false,
       "secret": false,
-      "help": "Semicolon-separated, case-insensitive substrings of folder names to skip entirely (defaults to common redistributable/installer folder names). Applies across every configured games folder."
+      "help": "Semicolon-separated, case-insensitive substrings of folder names to skip entirely (defaults to common redistributable/installer folder names). Applies across all folders above.",
+      "group": {
+        "id": "advanced",
+        "kind": "advanced",
+        "label": "Advanced",
+        "help": "For folders with a different name, title or program."
+      }
     },
     {
       "key": "hidden",
@@ -56,7 +168,13 @@
       "type": "string",
       "required": false,
       "secret": false,
-      "help": "Semicolon-separated exact folder names to exclude from the library. Applies across every configured games folder."
+      "help": "Semicolon-separated exact folder names to exclude from the library. Applies across all folders above.",
+      "group": {
+        "id": "advanced",
+        "kind": "advanced",
+        "label": "Advanced",
+        "help": "For folders with a different name, title or program."
+      }
     },
     {
       "key": "titles",
@@ -64,7 +182,13 @@
       "type": "string",
       "required": false,
       "secret": false,
-      "help": "Semicolon-separated FolderName=Title pairs that replace the cleaned folder name as the game's title. Applies across every configured games folder."
+      "help": "Semicolon-separated FolderName=Title pairs that replace the cleaned folder name as the game's title. Applies across all folders above.",
+      "group": {
+        "id": "advanced",
+        "kind": "advanced",
+        "label": "Advanced",
+        "help": "For folders with a different name, title or program."
+      }
     },
     {
       "key": "executables",
@@ -72,7 +196,13 @@
       "type": "string",
       "required": false,
       "secret": false,
-      "help": "Semicolon-separated FolderName=relative/path/to/game.exe overrides for folders where the wrong executable was picked. Applies across every configured games folder."
+      "help": "Semicolon-separated FolderName=relative/path/to/game.exe overrides for folders where the wrong executable was picked. Applies across every configured games folder.",
+      "group": {
+        "id": "advanced",
+        "kind": "advanced",
+        "label": "Advanced",
+        "help": "For folders with a different name, title or program."
+      }
     }
   ],
   "presentation": {
@@ -81,7 +211,8 @@
   },
   "capabilities": {
     "library": "v1",
-    "launch": "v2"
+    "launch": "v2",
+    "install": "v1"
   },
   "entry": "index.js"
 }

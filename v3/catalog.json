@@ -128,13 +128,13 @@
       "type": "service",
       "id": "local-folder",
       "manifestId": "local-folder",
-      "name": "Local Folder",
-      "version": "3.0.0",
+      "name": "Local Games",
+      "version": "3.1.0",
       "apiVersion": "v1",
       "trust": "official",
       "maintainer": "unu",
-      "summary": "Discover installed games from up to four folders you point at, no storefront required.",
-      "description": "Scans up to four user-approved folders (for example one per disk), one level deep, for installed Windows games: each subfolder is treated as a game and its most likely .exe is picked (with manual overrides available). No account, no network, no ownership claim beyond what is found on disk.",
+      "summary": "Play the games in your folders, and install the ones you keep for later.",
+      "description": "Scans up to four folders of installed games (for example one per disk), one level deep: each subfolder is one game, started from its most likely .exe. Optionally lists up to four folders of games to install too, on this PC, a USB drive or your network: Install opens a game's folder so you run its setup yourself, and the same card offers Play once the game is installed. No account, no network, no downloads.",
       "license": "Bundled",
       "installSource": {
         "path": "services/local-folder"
@@ -144,6 +144,7 @@
         "tags": [
           "library",
           "local",
+          "install",
           "launch"
         ],
         "categories": [
@@ -152,7 +153,7 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/local-folder/local-folder.unu",
-        "digest": "8ea1cb86849504c742725012e0c7338430b9ad79354f041f3ef81ba42ad3d40f"
+        "digest": "3ea0a0a7679d8334bf0eacd7cbd35e90d70e9942ec7838f109e7efcff9e6b68d"
       }
     },
     {
