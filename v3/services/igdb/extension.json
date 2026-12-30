@@ -1,7 +1,8 @@
 {
   "id": "igdb",
   "type": "service",
-  "version": "2.2.1",
+  "version": "2.2.3",
+  "needsUnu": "0.10",
   "name": "IGDB",
   "permissions": {
     "http": {

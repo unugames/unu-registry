@@ -285,7 +285,7 @@
       "id": "igdb",
       "manifestId": "igdb",
       "name": "IGDB",
-      "version": "2.2.1",
+      "version": "2.2.3",
       "apiVersion": "v1",
       "trust": "official",
       "maintainer": "unu",
@@ -309,6 +309,38 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/igdb/igdb.unu",
+        "digest": "96fa06748c61ec1945a6a580d1788fa5a8244c9173d1d2b04d61138b8856d902"
+      }
+    },
+    {
+      "type": "service",
+      "id": "igdb",
+      "manifestId": "igdb",
+      "name": "IGDB",
+      "version": "2.2.1",
+      "apiVersion": "v1",
+      "trust": "official",
+      "maintainer": "unu",
+      "summary": "Fetch descriptions, genres, release info, screenshots, and video trailers from IGDB.",
+      "description": "Uses a Twitch app-access token to enrich discovered games with descriptions, genres, developers, release years, ratings, cover/background art, screenshots, and video trailers for the game detail view. The provider returns asset references and video descriptors; unu resolves, caches, and serves the images.",
+      "license": "Bundled",
+      "installSource": {
+        "path": "older/service/igdb/2.2.1"
+      },
+      "service": {
+        "recommendedForOnboarding": true,
+        "tags": [
+          "metadata",
+          "descriptions",
+          "screenshots",
+          "videos"
+        ],
+        "categories": [
+          "Metadata"
+        ]
+      },
+      "archive": {
+        "url": "https://unugames.github.io/unu-registry/v3/older/service/igdb/2.2.1/igdb.unu",
         "digest": "cfd63ad531fa79b6c9bb51312aa5520746517fd8ceba510fb4b2c0b49f1a4c54"
       }
     },
