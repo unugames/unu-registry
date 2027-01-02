@@ -1,7 +1,7 @@
 {
   "id": "local-folder",
   "type": "service",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "needsUnu": "0.10",
   "name": "Local Games",
   "permissions": {
@@ -22,7 +22,8 @@
         "kind": "folders",
         "label": "Installed games",
         "help": "Folders with games that are ready to play. Each folder inside is one game.",
-        "addLabel": "Add another folder"
+        "addLabel": "Add another folder",
+        "games": "installed"
       }
     },
     {
@@ -37,7 +38,8 @@
         "kind": "folders",
         "label": "Installed games",
         "help": "Folders with games that are ready to play. Each folder inside is one game.",
-        "addLabel": "Add another folder"
+        "addLabel": "Add another folder",
+        "games": "installed"
       }
     },
     {
@@ -52,7 +54,8 @@
         "kind": "folders",
         "label": "Installed games",
         "help": "Folders with games that are ready to play. Each folder inside is one game.",
-        "addLabel": "Add another folder"
+        "addLabel": "Add another folder",
+        "games": "installed"
       }
     },
     {
@@ -67,7 +70,8 @@
         "kind": "folders",
         "label": "Installed games",
         "help": "Folders with games that are ready to play. Each folder inside is one game.",
-        "addLabel": "Add another folder"
+        "addLabel": "Add another folder",
+        "games": "installed"
       }
     },
     {
@@ -83,7 +87,8 @@
         "label": "Games to install",
         "help": "Optional. Folders with games you keep and install when you want to play: on this PC, a USB drive or your network.",
         "addLabel": "Add another folder",
-        "addFirstLabel": "Add a folder"
+        "addFirstLabel": "Add a folder",
+        "games": "toInstall"
       }
     },
     {
@@ -99,7 +104,8 @@
         "label": "Games to install",
         "help": "Optional. Folders with games you keep and install when you want to play: on this PC, a USB drive or your network.",
         "addLabel": "Add another folder",
-        "addFirstLabel": "Add a folder"
+        "addFirstLabel": "Add a folder",
+        "games": "toInstall"
       }
     },
     {
@@ -115,7 +121,8 @@
         "label": "Games to install",
         "help": "Optional. Folders with games you keep and install when you want to play: on this PC, a USB drive or your network.",
         "addLabel": "Add another folder",
-        "addFirstLabel": "Add a folder"
+        "addFirstLabel": "Add a folder",
+        "games": "toInstall"
       }
     },
     {
@@ -131,7 +138,8 @@
         "label": "Games to install",
         "help": "Optional. Folders with games you keep and install when you want to play: on this PC, a USB drive or your network.",
         "addLabel": "Add another folder",
-        "addFirstLabel": "Add a folder"
+        "addFirstLabel": "Add a folder",
+        "games": "toInstall"
       }
     },
     {
@@ -141,12 +149,7 @@
       "required": false,
       "secret": false,
       "help": "Semicolon-separated Install folder=Installed folder pairs, for games whose installed folder has a different name.",
-      "group": {
-        "id": "advanced",
-        "kind": "advanced",
-        "label": "Advanced",
-        "help": "For folders with a different name, title or program."
-      }
+      "choices": "installedAs"
     },
     {
       "key": "ignore",
@@ -159,7 +162,7 @@
         "id": "advanced",
         "kind": "advanced",
         "label": "Advanced",
-        "help": "For folders with a different name, title or program."
+        "help": "Skip folders with certain words in their name."
       }
     },
     {
@@ -169,12 +172,7 @@
       "required": false,
       "secret": false,
       "help": "Semicolon-separated exact folder names to exclude from the library. Applies across all folders above.",
-      "group": {
-        "id": "advanced",
-        "kind": "advanced",
-        "label": "Advanced",
-        "help": "For folders with a different name, title or program."
-      }
+      "choices": "hidden"
     },
     {
       "key": "titles",
@@ -183,26 +181,16 @@
       "required": false,
       "secret": false,
       "help": "Semicolon-separated FolderName=Title pairs that replace the cleaned folder name as the game's title. Applies across all folders above.",
-      "group": {
-        "id": "advanced",
-        "kind": "advanced",
-        "label": "Advanced",
-        "help": "For folders with a different name, title or program."
-      }
+      "choices": "titles"
     },
     {
       "key": "executables",
-      "label": "Executable overrides",
+      "label": "Game programs",
       "type": "string",
       "required": false,
       "secret": false,
-      "help": "Semicolon-separated FolderName=relative/path/to/game.exe overrides for folders where the wrong executable was picked. Applies across every configured games folder.",
-      "group": {
-        "id": "advanced",
-        "kind": "advanced",
-        "label": "Advanced",
-        "help": "For folders with a different name, title or program."
-      }
+      "help": "Choose which program starts a game.",
+      "choices": "programs"
     }
   ],
   "presentation": {

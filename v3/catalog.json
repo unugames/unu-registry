@@ -129,7 +129,7 @@
       "id": "local-folder",
       "manifestId": "local-folder",
       "name": "Local Games",
-      "version": "3.1.0",
+      "version": "3.2.0",
       "apiVersion": "v1",
       "trust": "official",
       "maintainer": "unu",
@@ -153,7 +153,7 @@
       },
       "archive": {
         "url": "https://unugames.github.io/unu-registry/v3/services/local-folder/local-folder.unu",
-        "digest": "3ea0a0a7679d8334bf0eacd7cbd35e90d70e9942ec7838f109e7efcff9e6b68d"
+        "digest": "b47e1fd4c5197eeb79d81c54caee50f561e6c286c4c393a9b1422854862e7648"
       }
     },
     {
